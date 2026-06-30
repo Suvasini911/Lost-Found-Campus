@@ -37,4 +37,4 @@ A simple Android application that helps students post and find lost/found items 
 - Contact person who posted item
 
 ## 👨‍💻 Developed By
-Suyesha Chettri
+Suvasini.
